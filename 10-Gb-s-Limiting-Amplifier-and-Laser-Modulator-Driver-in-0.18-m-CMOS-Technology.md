@@ -6,7 +6,7 @@ Fig 1.Limiting amplifier architecture
 
 **1、Amplifier core**
 
-1.1 The choice of series n
+**1.1 The choice of series n**
 
     - 级数越高，GBW（增益带宽积）的限制越小。
 
@@ -26,4 +26,12 @@ Fig 1.Limiting amplifier architecture
 
     - 克服3阶增益级自身的增益峰值，保证其幅频特性的平坦度。
 
+![3](https://github.com/Darlinggzt/Image/blob/master/Active%20feedback.png)
 
+Fig 2.Active feedback architecture
+
+**1.3 Active Feedback Cell**
+
+**Where M7 and M8 partially cancel the effect gate-drain and gate-source capacitors of M1 and M2.**
+
+**1.4  The Passive Inductor of Analysis**
