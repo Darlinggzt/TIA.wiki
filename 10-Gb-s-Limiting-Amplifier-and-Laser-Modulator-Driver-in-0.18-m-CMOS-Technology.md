@@ -15,4 +15,4 @@ Fig 1.Limiting amplifier architecture
     - 在GBW和noise之间权衡，通常取**n=4**。
 
     - 级数n的选择也受阶数m的影响。
-
+![2](https://github.com/Darlinggzt/Image/blob/master/bandwidth.png)
