@@ -3,3 +3,16 @@ A limiting amplifier incorporates active feedback,inductive peaking,and negative
 ![1](https://github.com/Darlinggzt/Image/blob/master/Limiting%20amplifier%20architecture.png)
 
 Fig 1.Limiting amplifier architecture
+
+# **1、Amplifier core**
+
+1.1 The choice of series n
+
+    - 级数越高，GBW（增益带宽积）的限制越小。
+
+    - 级数越高，功耗也随之增大，且每级降低的增益会积累噪声，使得运放的输入参考噪声增大。
+
+    - 在GBW和noise之间权衡，通常取**n=4**。
+
+    - 级数n的选择也受阶数m的影响。
+
