@@ -15,4 +15,15 @@ Fig 1.Limiting amplifier architecture
     - 在GBW和noise之间权衡，通常取**n=4**。
 
     - 级数n的选择也受阶数m的影响。
+
 ![2](https://github.com/Darlinggzt/Image/blob/master/bandwidth.png)
+
+**1.2 The necessity of introducing interstage feedback technology**
+
+    - 级数越高，GBW（增益带宽积）的限制越小。
+
+    - 进一步提高信号带宽。
+
+    - 克服3阶增益级自身的增益峰值，保证其幅频特性的平坦度。
+
+
