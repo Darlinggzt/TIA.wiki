@@ -18,7 +18,7 @@ Fig 2.Active feedback architecture
 **1.3 Active Feedback Cell**  
 ![4](https://github.com/Darlinggzt/Image/blob/master/Active%20feedback%20cell.png)  
 Fig 3.Active Feedback Cell    
-Where M7 and M8 partially cancel the effect gate-drain and gate-source capacitors of M1 and M2.  
+**Where M7 and M8 partially cancel the effect gate-drain and gate-source capacitors of M1 and M2.**    
 ![6](https://github.com/Darlinggzt/Image/blob/master/Table%201.png)  
 **1.4  The Passive Inductor of Analysis **   
 ![5](https://github.com/Darlinggzt/Image/blob/master/Analysis%20of%20passive%20inductor.png)  
