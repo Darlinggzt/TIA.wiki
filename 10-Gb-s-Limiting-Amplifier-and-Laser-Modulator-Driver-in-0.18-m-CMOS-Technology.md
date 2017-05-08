@@ -23,5 +23,5 @@ Where M7 and M8 partially cancel the effect gate-drain and gate-source capacitor
 **1.4  The Passive Inductor of Analysis **   
 ![5](https://github.com/Darlinggzt/Image/blob/master/Analysis%20of%20passive%20inductor.png)  
 Fig 4.The Passive Inductor of Analysis  
-
-
+**2.Reference**  
+<https://github.com/Darlinggzt/Blog/blob/master/10%20Gbs%20Limiting%20Amplifier%20and%20Laser%20Modulator%20Driver%20in%200.18-um%20CMOS%20Technology.pdf>
